@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Medicine Reminder App</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="scene" aria-hidden="true">
+  <div class="floating pill half" style="left:10%;top:15%;animation:floatSlow 18s linear infinite;transform:translateZ(-220px) scale(.9)">💊</div>
+  <div class="floating pill solid" style="left:80%;top:25%;animation:floatMedium 14s linear infinite;transform:translateZ(-120px) scale(.85)">Pill</div>
+  <div class="floating bottle" style="left:20%;top:70%;animation:floatFast 10s linear infinite;transform:translateZ(-60px) scale(.9)">Rx</div>
+</div>
+<div class="app-wrap">
+  <div class="container">
+    <div class="dark-toggle"><button onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button></div>
+    <h2>💊 Medicine Reminder</h2>
+    <input type="text" id="medicineName" placeholder="Medicine Name" />
+    <input type="text" id="medicineDosage" placeholder="Dosage / Quantity" />
+    <input type="date" id="medicineDate" />
+    <input type="time" id="medicineTime" />
+    <button onclick="addReminder()">➕ Add Reminder</button>
+    <div class="reminder-list" id="reminderList"></div>
+  </div>
+</div>
+<audio id="notifySound" src="https://www.myinstants.com/media/sounds/notification.mp3"></audio>
+<script src="script.js"></script>
+</body>
+</html>
